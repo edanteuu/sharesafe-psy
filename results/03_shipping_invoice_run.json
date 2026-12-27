@@ -1,0 +1,192 @@
+{
+  "file": "03_shipping_invoice.png",
+  "status": "SAFE_TO_SHARE",
+  "findings": [
+    {
+      "type": "person_name",
+      "exact_text": "Budi Santoso",
+      "bbox": [
+        43,
+        197,
+        343,
+        229
+      ],
+      "reason": "checklist category person_name",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "address",
+      "exact_text": "Jl. Kenanga Raya No. 21",
+      "bbox": [
+        41,
+        238,
+        443,
+        270
+      ],
+      "reason": "checklist category address",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "address",
+      "exact_text": "RT 003 RW 005, Cimahi 40521",
+      "bbox": [
+        44,
+        278,
+        552,
+        303
+      ],
+      "reason": "checklist category address",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "phone",
+      "exact_text": "0857-1122-3344",
+      "bbox": [
+        46,
+        317,
+        391,
+        341
+      ],
+      "reason": "checklist category phone",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    }
+  ],
+  "public_keep": [],
+  "detect_raw": "{\n    \"person_name\": [\"Budi Santoso\"],\n    \"address\": [\"Jl. Kenanga Raya No. 21\", \"RT 003 RW 005, Cimahi 40521\"],\n    \"phone\": [\"0857-1122-3344\"],\n    \"email\": [],\n    \"account_number\": [],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "detect_elapsed_s": 18.29,
+  "verify_raw": "{\n    \"person_name\": [],\n    \"address\": [],\n    \"phone\": [],\n    \"email\": [],\n    \"account_number\": [],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [\"Rp630.000\"],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "verify_elapsed_s": 24.49,
+  "remaining": [],
+  "ocr_lines": [
+    {
+      "text": "INVOICEINV-7781",
+      "score": 0.9743162433306376,
+      "bbox": [
+        48,
+        41,
+        490,
+        70
+      ]
+    },
+    {
+      "text": "GudangOnline - label pengiriman",
+      "score": 0.9969836281191918,
+      "bbox": [
+        43,
+        82,
+        561,
+        111
+      ]
+    },
+    {
+      "text": "Kirim ke:",
+      "score": 0.9860089818636576,
+      "bbox": [
+        43,
+        159,
+        184,
+        186
+      ]
+    },
+    {
+      "text": "Budi Santoso",
+      "score": 0.9979387819766998,
+      "bbox": [
+        43,
+        197,
+        343,
+        229
+      ]
+    },
+    {
+      "text": "Jl. Kenanga Raya No. 21",
+      "score": 0.9699225373890089,
+      "bbox": [
+        41,
+        238,
+        443,
+        270
+      ]
+    },
+    {
+      "text": "RT 003 RW005,Cimahi40521",
+      "score": 0.9622653524080912,
+      "bbox": [
+        44,
+        278,
+        552,
+        303
+      ]
+    },
+    {
+      "text": "HP:0857-1122-3344",
+      "score": 0.998017644180971,
+      "bbox": [
+        46,
+        317,
+        391,
+        341
+      ]
+    },
+    {
+      "text": "1x Keyboard mekanik Rp450.000",
+      "score": 0.966769999471204,
+      "bbox": [
+        46,
+        398,
+        580,
+        424
+      ]
+    },
+    {
+      "text": "lx Mouse wireless  Rpl80.000",
+      "score": 0.9381760848420007,
+      "bbox": [
+        43,
+        434,
+        551,
+        463
+      ]
+    },
+    {
+      "text": "Total: Rp630.000",
+      "score": 0.9987085983157158,
+      "bbox": [
+        42,
+        471,
+        404,
+        504
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "applied": [
+        "Budi Santoso",
+        "Jl. Kenanga Raya No. 21",
+        "RT 003 RW 005, Cimahi 40521",
+        "0857-1122-3344"
+      ],
+      "unlocated": []
+    },
+    {
+      "verify_false_positives_dropped": [
+        "Rp630.000"
+      ]
+    }
+  ],
+  "total_elapsed_s": 59.81
+}
