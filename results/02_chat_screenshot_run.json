@@ -1,0 +1,161 @@
+{
+  "file": "02_chat_screenshot.png",
+  "status": "SAFE_TO_SHARE",
+  "findings": [
+    {
+      "type": "address",
+      "exact_text": "Jl. Melati No. 8, Bandung",
+      "bbox": [
+        354,
+        328,
+        770,
+        363
+      ],
+      "reason": "checklist category address",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "email",
+      "exact_text": "sari.w@example.com",
+      "bbox": [
+        358,
+        371,
+        799,
+        397
+      ],
+      "reason": "checklist category email",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "otp_code",
+      "exact_text": "482913",
+      "bbox": [
+        71,
+        470,
+        489,
+        496
+      ],
+      "reason": "checklist category otp_code",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    }
+  ],
+  "public_keep": [],
+  "detect_raw": "{\n    \"person_name\": [],\n    \"address\": [\"Jl. Melati No. 8, Bandung\"],\n    \"phone\": [],\n    \"email\": [\"sari.w@example.com\"],\n    \"account_number\": [],\n    \"card_number\": [],\n    \"otp_code\": \"482913\",\n    \"national_id\": [],\n    \"balance\": [],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "detect_elapsed_s": 125.2,
+  "verify_raw": "{\n    \"person_name\": [],\n    \"address\": [],\n    \"phone\": [],\n    \"email\": [],\n    \"account_number\": [],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "verify_elapsed_s": 78.25,
+  "remaining": [],
+  "ocr_lines": [
+    {
+      "text": "Toko Berkah - Admin",
+      "score": 0.9974197212018465,
+      "bbox": [
+        43,
+        32,
+        507,
+        61
+      ]
+    },
+    {
+      "text": "Halo kak, paketnya dikirim",
+      "score": 0.9895838223970853,
+      "bbox": [
+        71,
+        156,
+        516,
+        184
+      ]
+    },
+    {
+      "text": "hari ini ya. Terima kasih!",
+      "score": 0.9974683018831106,
+      "bbox": [
+        70,
+        195,
+        480,
+        223
+      ]
+    },
+    {
+      "text": "Siap, alamat saya:",
+      "score": 0.9993200931284163,
+      "bbox": [
+        357,
+        291,
+        674,
+        324
+      ]
+    },
+    {
+      "text": "Jl. Melati No. 8, Bandung",
+      "score": 0.9788729929924012,
+      "bbox": [
+        354,
+        328,
+        770,
+        363
+      ]
+    },
+    {
+      "text": "email: sari.w@example.com",
+      "score": 0.9986872029304504,
+      "bbox": [
+        358,
+        371,
+        799,
+        397
+      ]
+    },
+    {
+      "text": "Kode OTP kakak: 482913",
+      "score": 0.9773320013826544,
+      "bbox": [
+        71,
+        470,
+        489,
+        496
+      ]
+    },
+    {
+      "text": "Jangan dibagikan ke siapa pun.",
+      "score": 0.991689016421636,
+      "bbox": [
+        67,
+        509,
+        522,
+        534
+      ]
+    },
+    {
+      "text": "Oke, sudah saya terima.",
+      "score": 0.9802692506624304,
+      "bbox": [
+        358,
+        602,
+        764,
+        633
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "applied": [
+        "Jl. Melati No. 8, Bandung",
+        "sari.w@example.com",
+        "482913"
+      ],
+      "unlocated": []
+    }
+  ],
+  "total_elapsed_s": 220.32
+}
