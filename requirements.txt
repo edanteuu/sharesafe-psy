@@ -1,0 +1,4 @@
+pillow>=10
+# Optional but recommended: text geometry + regex safety-net feed.
+# Without it, ShareSafe Psy uses VisionPsy2's own bboxes (--no-ocr).
+rapidocr-onnxruntime>=1.3
