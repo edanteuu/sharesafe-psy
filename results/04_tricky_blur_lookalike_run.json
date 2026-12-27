@@ -1,0 +1,149 @@
+{
+  "file": "04_tricky_blur_lookalike.png",
+  "status": "SAFE_TO_SHARE",
+  "findings": [
+    {
+      "type": "account_number",
+      "exact_text": "0812-3456-7890",
+      "bbox": [
+        28,
+        232,
+        361,
+        279
+      ],
+      "reason": "checklist category account_number",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "account_number",
+      "exact_text": "8801234568",
+      "bbox": [
+        22,
+        132,
+        566,
+        195
+      ],
+      "reason": "regex safety-net on OCR line: Rekening tujuan: 8801234568",
+      "confidence": 0.6,
+      "source": "regex_policy",
+      "enabled": true,
+      "located_by": "ocr_match"
+    }
+  ],
+  "public_keep": [
+    {
+      "exact_text": "TOKO BERKAH JAYA",
+      "reason": "model marked public"
+    }
+  ],
+  "detect_raw": "{\n    \"person_name\": [],\n    \"address\": [],\n    \"phone\": [],\n    \"email\": [],\n    \"account_number\": [\"0812-3456-7890\"],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [\"Rp99.000\"],\n    \"password\": [],\n    \"date_of_birth\": [],\n    \"public_keep\": \"TOKO BERKAH JAYA\"\n}",
+  "detect_elapsed_s": 43.53,
+  "verify_raw": "{\n    \"person_name\": [],\n    \"address\": [],\n    \"phone\": [],\n    \"email\": [],\n    \"account_number\": [\"8801234567\"],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [\"Rp99.000\"],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "verify_elapsed_s": 61.68,
+  "remaining": [],
+  "ocr_lines": [
+    {
+      "text": "TOKOBERKAH JAYA",
+      "score": 0.9626842816670735,
+      "bbox": [
+        17,
+        47,
+        429,
+        101
+      ]
+    },
+    {
+      "text": "OrderID:8801234567",
+      "score": 0.9801816509829627,
+      "bbox": [
+        22,
+        94,
+        422,
+        147
+      ]
+    },
+    {
+      "text": "Rekening tujuan: 8801234568",
+      "score": 0.9809931715329488,
+      "bbox": [
+        22,
+        132,
+        566,
+        195
+      ]
+    },
+    {
+      "text": "a.n. Sari Wulandari",
+      "score": 0.9815711128084283,
+      "bbox": [
+        26,
+        188,
+        349,
+        238
+      ]
+    },
+    {
+      "text": "WA:0812-3456-7890",
+      "score": 0.9964876420357648,
+      "bbox": [
+        28,
+        232,
+        361,
+        279
+      ]
+    },
+    {
+      "text": "Total: Rp99.000",
+      "score": 0.9929072539011637,
+      "bbox": [
+        30,
+        275,
+        348,
+        327
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "applied": [
+        "0812-3456-7890",
+        "8801234568"
+      ],
+      "unlocated": []
+    },
+    {
+      "detect_false_positives_dropped": [
+        "Rp99.000"
+      ]
+    },
+    {
+      "verify_false_positives_dropped": [
+        "8801234567",
+        "Rp99.000"
+      ]
+    },
+    {
+      "round": 2,
+      "applied": [
+        "a.n. Sari Wulandari"
+      ],
+      "unlocated": []
+    },
+    {
+      "round": 2,
+      "verify_raw": "{\n    \"person_name\": [],\n    \"address\": [],\n    \"phone\": [],\n    \"email\": [],\n    \"account_number\": [\"8801234567\"],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [\"Rp99.000\"],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+      "verify_elapsed_s": 61.68
+    },
+    {
+      "verify_false_positives_dropped": [
+        "8801234567",
+        "Rp99.000"
+      ]
+    }
+  ],
+  "total_elapsed_s": 228.12
+}
