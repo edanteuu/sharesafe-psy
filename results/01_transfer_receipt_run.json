@@ -1,0 +1,213 @@
+{
+  "file": "01_transfer_receipt.png",
+  "status": "SAFE_TO_SHARE",
+  "findings": [
+    {
+      "type": "person_name",
+      "exact_text": "Sari Wulandari",
+      "bbox": [
+        42,
+        345,
+        361,
+        376
+      ],
+      "reason": "checklist category person_name",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "phone",
+      "exact_text": "0812-3456-7890",
+      "bbox": [
+        44,
+        504,
+        390,
+        530
+      ],
+      "reason": "checklist category phone",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "account_number",
+      "exact_text": "1234567890",
+      "bbox": [
+        44,
+        423,
+        307,
+        454
+      ],
+      "reason": "checklist category account_number",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    },
+    {
+      "type": "balance",
+      "exact_text": "Rp2.450.000",
+      "bbox": [
+        44,
+        629,
+        493,
+        655
+      ],
+      "reason": "checklist category balance",
+      "confidence": 0.9,
+      "source": "visionpsy2",
+      "enabled": true,
+      "located_by": "ocr_match"
+    }
+  ],
+  "public_keep": [],
+  "detect_raw": "{\n    \"person_name\": [\"Sari Wulandari\"],\n    \"address\": [],\n    \"phone\": [\"0812-3456-7890\"],\n    \"email\": [],\n    \"account_number\": [\"1234567890\"],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [\"Rp2.450.000\"],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "detect_elapsed_s": 86.26,
+  "verify_raw": "{\n    \"person_name\": [],\n    \"address\": [],\n    \"phone\": [],\n    \"email\": [],\n    \"account_number\": [\"INV-2048\"],\n    \"card_number\": [],\n    \"otp_code\": [],\n    \"national_id\": [],\n    \"balance\": [\"Rp150.000\"],\n    \"password\": [],\n    \"date_of_birth\": []\n}",
+  "verify_elapsed_s": 94.9,
+  "remaining": [],
+  "ocr_lines": [
+    {
+      "text": "BUKTI TRANSFER",
+      "score": 0.9697125979832241,
+      "bbox": [
+        47,
+        33,
+        496,
+        67
+      ]
+    },
+    {
+      "text": "TOKO BERKAH JAYA",
+      "score": 0.953864112496376,
+      "bbox": [
+        42,
+        150,
+        454,
+        181
+      ]
+    },
+    {
+      "text": "Order #INV-2048",
+      "score": 0.9877683440844218,
+      "bbox": [
+        44,
+        191,
+        332,
+        217
+      ]
+    },
+    {
+      "text": "Tanggal: 12 Januari 2027",
+      "score": 0.9906228085358938,
+      "bbox": [
+        40,
+        227,
+        432,
+        258
+      ]
+    },
+    {
+      "text": "Nama penerima:",
+      "score": 0.9997976805482592,
+      "bbox": [
+        43,
+        310,
+        308,
+        336
+      ]
+    },
+    {
+      "text": "Sari Wulandari",
+      "score": 0.9652837812900543,
+      "bbox": [
+        42,
+        345,
+        361,
+        376
+      ]
+    },
+    {
+      "text": "No. Rekening:",
+      "score": 0.9967109698515672,
+      "bbox": [
+        40,
+        383,
+        263,
+        416
+      ]
+    },
+    {
+      "text": "1234567890",
+      "score": 0.999869418144226,
+      "bbox": [
+        44,
+        423,
+        307,
+        454
+      ]
+    },
+    {
+      "text": "WhatsApp:",
+      "score": 0.9995952579710219,
+      "bbox": [
+        40,
+        463,
+        218,
+        495
+      ]
+    },
+    {
+      "text": "0812-3456-7890",
+      "score": 0.9996946368898664,
+      "bbox": [
+        44,
+        504,
+        390,
+        530
+      ]
+    },
+    {
+      "text": "Total bayar: Rp150.000",
+      "score": 0.9965542690320448,
+      "bbox": [
+        43,
+        588,
+        507,
+        618
+      ]
+    },
+    {
+      "text": "Saldo tersisa: Rp2.450.000",
+      "score": 0.9978870497300074,
+      "bbox": [
+        44,
+        629,
+        493,
+        655
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "applied": [
+        "Sari Wulandari",
+        "0812-3456-7890",
+        "1234567890",
+        "Rp2.450.000"
+      ],
+      "unlocated": []
+    },
+    {
+      "verify_false_positives_dropped": [
+        "INV-2048",
+        "Rp150.000"
+      ]
+    }
+  ],
+  "total_elapsed_s": 243.96
+}
