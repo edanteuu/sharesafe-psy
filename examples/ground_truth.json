@@ -1,0 +1,349 @@
+[
+  {
+    "file": "01_transfer_receipt.png",
+    "size": [
+      900,
+      1150
+    ],
+    "elements": [
+      {
+        "text": "TOKO BERKAH JAYA",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          177,
+          410,
+          209
+        ]
+      },
+      {
+        "text": "Order #INV-2048",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          223,
+          297,
+          246
+        ]
+      },
+      {
+        "text": "Tanggal: 12 Januari 2027",
+        "kind": "public",
+        "bbox_px": [
+          39,
+          267,
+          388,
+          294
+        ]
+      },
+      {
+        "text": "Sari Wulandari",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          402,
+          324,
+          428
+        ]
+      },
+      {
+        "text": "1234567890",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          493,
+          277,
+          518
+        ]
+      },
+      {
+        "text": "0812-3456-7890",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          583,
+          352,
+          608
+        ]
+      },
+      {
+        "text": "Total bayar: Rp150.000",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          680,
+          458,
+          711
+        ]
+      },
+      {
+        "text": "Saldo tersisa: Rp2.450.000",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          725,
+          445,
+          754
+        ]
+      }
+    ]
+  },
+  {
+    "file": "02_chat_screenshot.png",
+    "size": [
+      900,
+      1150
+    ],
+    "elements": [
+      {
+        "text": "Toko Berkah - Admin",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          39,
+          457,
+          66
+        ]
+      },
+      {
+        "text": "Halo kak, paketnya dikirim",
+        "kind": "public",
+        "bbox_px": [
+          64,
+          183,
+          464,
+          212
+        ]
+      },
+      {
+        "text": "hari ini ya. Terima kasih!",
+        "kind": "public",
+        "bbox_px": [
+          64,
+          227,
+          432,
+          256
+        ]
+      },
+      {
+        "text": "Jl. Melati No. 8, Bandung",
+        "kind": "secret",
+        "bbox_px": [
+          322,
+          385,
+          693,
+          414
+        ]
+      },
+      {
+        "text": "email: sari.w@example.com",
+        "kind": "secret",
+        "bbox_px": [
+          324,
+          429,
+          720,
+          456
+        ]
+      },
+      {
+        "text": "Kode OTP kakak: 482913",
+        "kind": "secret",
+        "bbox_px": [
+          64,
+          543,
+          439,
+          566
+        ]
+      },
+      {
+        "text": "Jangan dibagikan ke siapa pun.",
+        "kind": "public",
+        "bbox_px": [
+          62,
+          587,
+          470,
+          612
+        ]
+      },
+      {
+        "text": "Oke, sudah saya terima.",
+        "kind": "public",
+        "bbox_px": [
+          324,
+          697,
+          690,
+          726
+        ]
+      }
+    ]
+  },
+  {
+    "file": "03_shipping_invoice.png",
+    "size": [
+      900,
+      1150
+    ],
+    "elements": [
+      {
+        "text": "INVOICE INV-7781",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          48,
+          442,
+          78
+        ]
+      },
+      {
+        "text": "GudangOnline - label pengiriman",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          99,
+          505,
+          126
+        ]
+      },
+      {
+        "text": "Budi Santoso",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          231,
+          308,
+          258
+        ]
+      },
+      {
+        "text": "Jl. Kenanga Raya No. 21",
+        "kind": "secret",
+        "bbox_px": [
+          38,
+          279,
+          398,
+          308
+        ]
+      },
+      {
+        "text": "RT 003 RW 005, Cimahi 40521",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          323,
+          498,
+          349
+        ]
+      },
+      {
+        "text": "HP: 0857-1122-3344",
+        "kind": "secret",
+        "bbox_px": [
+          40,
+          368,
+          351,
+          390
+        ]
+      },
+      {
+        "text": "1x Keyboard mekanik   Rp450.000",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          461,
+          523,
+          488
+        ]
+      },
+      {
+        "text": "1x Mouse wireless     Rp180.000",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          503,
+          494,
+          530
+        ]
+      },
+      {
+        "text": "Total: Rp630.000",
+        "kind": "public",
+        "bbox_px": [
+          40,
+          546,
+          364,
+          579
+        ]
+      }
+    ]
+  },
+  {
+    "file": "04_tricky_blur_lookalike.png",
+    "size": [
+      900,
+      1000
+    ],
+    "elements": [
+      {
+        "text": "TOKO BERKAH JAYA",
+        "kind": "public",
+        "bbox_px": [
+          16.853702572571184,
+          49.71425900589577,
+          388.0213810315377,
+          101.03470792793138
+        ]
+      },
+      {
+        "text": "Order ID: 8801234567",
+        "kind": "public",
+        "bbox_px": [
+          19.313492515989545,
+          97.1732067017902,
+          380.07618797746676,
+          139.98125978335975
+        ]
+      },
+      {
+        "text": "Rekening tujuan: 8801234568",
+        "kind": "secret",
+        "bbox_px": [
+          21.72094650316496,
+          136.6205067263756,
+          506.68005596790994,
+          192.90862512535216
+        ]
+      },
+      {
+        "text": "a.n. Sari Wulandari",
+        "kind": "secret",
+        "bbox_px": [
+          24.076064534097434,
+          191.9736910826772,
+          309.88920893273865,
+          229.8579179112714
+        ]
+      },
+      {
+        "text": "WA: 0812-3456-7890",
+        "kind": "secret",
+        "bbox_px": [
+          26.431182565029907,
+          236.28398867171774,
+          324.07087351199715,
+          271.8003583709635
+        ]
+      },
+      {
+        "text": "Total: Rp99.000",
+        "kind": "public",
+        "bbox_px": [
+          28.629292727233548,
+          279.01146847505396,
+          311.8652361715546,
+          324.72772371295594
+        ]
+      }
+    ],
+    "note": "blur radius 1.1, rotated 3 degrees, lookalike order/account digits"
+  }
+]
